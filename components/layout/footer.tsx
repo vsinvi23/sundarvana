@@ -15,7 +15,7 @@ export function Footer() {
       <div className="bg-cream">
         <Container className="flex justify-center py-8">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={asset("/images/sundar-arogyam-logo.png")} alt="Sundarvana Clinic: Ayurveda, Panchakarma, Diet and Lifestyle Care" width={1280} height={853} className="h-auto w-72 max-w-full" />
+          <img src={asset("/images/sundarvana-clinic-logo.png")} alt="Sundarvana Clinic: Ayurveda, Panchakarma, Diet and Lifestyle Care" width={277} height={282} className="h-40 w-auto max-w-full" />
         </Container>
       </div>
       <Container className="grid gap-10 py-14 md:grid-cols-4">

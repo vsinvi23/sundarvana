@@ -11,8 +11,8 @@ export const clinic = {
   whatsappBase: "https://wa.me/919876543210",
   whatsappHref:
     "https://wa.me/919876543210?text=Hello%20Sundar%20Arogyam%2C%20I%20would%20like%20to%20book%20a%20consultation.",
-  email: "sundararogyam@gmail.com",
-  siteUrl: process.env.NEXT_PUBLIC_SITE_URL ?? "https://sundararogyam.com",
+  email: "sundarvanaorg@gmail.com",
+  siteUrl: process.env.NEXT_PUBLIC_SITE_URL ?? "https://sundarvan.org",
   address: "Address to be confirmed",
   hours: "Timings to be confirmed",
   disclaimer:

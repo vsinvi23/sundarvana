@@ -5,10 +5,13 @@
  */
 import type { Condition, FAQ, Treatment } from "@/types";
 import { conditions } from "./conditions";
-import { treatments } from "./treatments";
+import { treatments as baseTreatments } from "./treatments";
+import { treatmentDetails } from "./treatment-details";
 import { faqs } from "./clinic";
 
 export { clinic } from "./clinic";
+
+const treatments: Treatment[] = baseTreatments.map((t) => ({ ...t, details: treatmentDetails[t.slug] }));
 
 export async function getConditions(): Promise<Condition[]> { return conditions; }
 export async function getCondition(slug: string): Promise<Condition | undefined> { return conditions.find((c) => c.slug === slug); }

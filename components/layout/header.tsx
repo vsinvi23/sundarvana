@@ -31,10 +31,10 @@ export function Header() {
   return (
     <header className="sticky top-0 z-40 border-b border-clay/15 bg-cream/95 backdrop-blur">
       <div className="h-1 bg-gradient-to-r from-clay via-gold to-sage" aria-hidden />
-      <Container className="flex h-24 max-w-[90rem] items-center justify-between gap-4 xl:h-32">
+      <Container className="flex h-32 max-w-[90rem] items-center justify-between gap-4 xl:h-40">
         <Link href="/" className="flex shrink-0 items-center" aria-label="Sundarvana Clinic, home">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={asset("/images/sundarvana-clinic-logo.png")} alt="Sundarvana Clinic: Ayurveda, Panchakarma, Diet and Lifestyle Care" width={277} height={282} className="h-20 w-auto sm:h-24 xl:h-28" />
+          <img src={asset("/images/sundarvana-clinic-logo.png")} alt="Sundarvana Clinic: Ayurveda, Panchakarma, Diet and Lifestyle Care" width={277} height={282} className="h-28 w-auto sm:h-32 xl:h-36" />
         </Link>
         <nav aria-label="Main" className="hidden items-center gap-6 lg:flex">
           {nav.map((n) => (

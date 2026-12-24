@@ -11,14 +11,14 @@ const cols = [
 
 export function Footer() {
   return (
-    <footer className="leaf-bg-dark mt-20 bg-primary text-white">
+    <footer className="leaf-bg-dark mt-12 bg-primary text-white">
       <div className="bg-cream">
-        <Container className="flex justify-center py-8">
+        <Container className="flex justify-center py-3">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={asset("/images/sundarvana-clinic-logo.png")} alt="Sundarvana Clinic: Ayurveda, Panchakarma, Diet and Lifestyle Care" width={277} height={282} className="h-40 w-auto max-w-full" />
+          <img src={asset("/images/sundarvana-clinic-logo.png")} alt="Sundarvana Clinic: Ayurveda, Panchakarma, Diet and Lifestyle Care" width={277} height={282} className="h-28 w-auto max-w-full" />
         </Container>
       </div>
-      <Container className="grid gap-10 py-14 md:grid-cols-4">
+      <Container className="grid gap-8 py-10 md:grid-cols-4">
         <div className="md:col-span-1">
           <p className="max-w-xs text-white/90">{clinic.tagline}</p>
           <p className="mt-4 text-sm text-white/85">{clinic.address}</p>

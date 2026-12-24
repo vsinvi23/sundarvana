@@ -23,6 +23,17 @@ export interface Treatment {
   /** Illustrative photo from the clinic content directory, stored under public/images/therapies. */
   photo?: string;
   safety: string[];
+  /** Educational overview shown on the treatment page. */
+  details?: TreatmentDetails;
+}
+
+export interface TreatmentDetails {
+  overview: string;
+  principle: string;
+  process: string;
+  benefits: string[];
+  preparation: string[];
+  aftercare: string[];
 }
 
 export interface FAQ {

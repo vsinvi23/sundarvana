@@ -42,11 +42,36 @@ export default async function TreatmentPage({ params }: Props) {
           ) : (
             <SiteImage name={t.image} alt={`Illustration for ${t.name}`} className="rounded-card shadow-soft" />
           )}
-          <p className="-mt-6 text-xs text-ink/70">Photos are illustrative and do not show a specific procedure at this clinic.</p>
+          <p className="text-xs text-ink/70">Photos are illustrative and do not show a specific procedure at this clinic.</p>
           <p role="note" className="flex items-start gap-3 rounded-xl border border-trust/30 bg-trust/10 p-4">
             <ShieldCheck aria-hidden className="mt-0.5 h-5 w-5 shrink-0 text-trust" />
             <span><strong>Doctor-supervised treatment.</strong> This therapy is offered only after assessment by a qualified Ayurvedic physician.</span>
           </p>
+          {t.details ? (
+            <>
+              <section aria-labelledby="about" className="space-y-4">
+                <h2 id="about" className="font-serif text-2xl text-primary">About {t.name}</h2>
+                <p className="text-ink/90">{t.details.overview}</p>
+                <p className="text-ink/90"><strong>Ayurvedic principle:</strong> {t.details.principle}</p>
+                <p className="text-ink/90"><strong>How it is performed:</strong> {t.details.process}</p>
+              </section>
+              <section aria-labelledby="benefits">
+                <h2 id="benefits" className="font-serif text-2xl text-primary">Commonly described benefits</h2>
+                <ul className="mt-3 list-disc space-y-2 pl-5 text-ink/90">{t.details.benefits.map((b) => <li key={b}>{b}</li>)}</ul>
+                <p className="mt-3 text-sm text-ink/70">These are traditional aims and are not guaranteed outcomes. Results vary between individuals.</p>
+              </section>
+              <div className="grid gap-6 md:grid-cols-2">
+                <section aria-labelledby="prep">
+                  <h2 id="prep" className="font-serif text-xl text-primary">Preparation</h2>
+                  <ul className="mt-3 list-disc space-y-2 pl-5 text-ink/90">{t.details.preparation.map((b) => <li key={b}>{b}</li>)}</ul>
+                </section>
+                <section aria-labelledby="aftercare">
+                  <h2 id="aftercare" className="font-serif text-xl text-primary">Aftercare</h2>
+                  <ul className="mt-3 list-disc space-y-2 pl-5 text-ink/90">{t.details.aftercare.map((b) => <li key={b}>{b}</li>)}</ul>
+                </section>
+              </div>
+            </>
+          ) : null}
           <section aria-labelledby="safe">
             <h2 id="safe" className="flex items-center gap-2 font-serif text-2xl text-primary"><AlertTriangle aria-hidden className="h-6 w-6 text-clay" /> Safety and suitability</h2>
             <ul className="mt-3 list-disc space-y-2 pl-5 text-ink/90">{t.safety.map((s) => <li key={s}>{s}</li>)}</ul>

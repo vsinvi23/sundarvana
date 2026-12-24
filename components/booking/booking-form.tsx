@@ -43,7 +43,7 @@ export function BookingForm({ treatments }: { treatments: Option[] }) {
         if (!res.ok) throw new Error("failed");
       } else {
         const lines = [
-          "Appointment request - Sundar Arogyam",
+          "Appointment request - Sundarvana",
           `Name: ${values.name}`, `Phone: ${values.phone}`, `Email: ${values.email}`,
           `Type: ${values.consultationType}`,
           `Treatment / concern: ${treatments.find((t) => t.value === values.preferredTreatment)?.label ?? values.preferredTreatment ?? "Not sure yet"}`,

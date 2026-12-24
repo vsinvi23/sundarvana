@@ -1,6 +1,6 @@
 import type { Treatment } from "@/types";
 
-// Source: Sundar Arogyam content directory, section 9 (Panchakarma & Supportive Therapies).
+// Source: Sundarvana content directory, section 9 (Panchakarma & Supportive Therapies).
 // Every therapy is planned only after an in-person assessment by a qualified Ayurvedic physician.
 const common = "Offered only after in-person assessment by a qualified Ayurvedic physician.";
 const hr = "Procedure details and suitability are decided individually; none are suitable for everyone.";

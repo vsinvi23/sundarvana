@@ -6,8 +6,8 @@ import { clinic } from "@/lib/data/clinic";
 import { buildMetadata } from "@/lib/utils/seo";
 
 export const metadata = buildMetadata({
-  title: "Contact Sundar Arogyam",
-  description: "Address, phone, WhatsApp, email and timings for Sundar Arogyam, Ayurveda & Panchakarma Centre.",
+  title: "Contact Sundarvana",
+  description: "Address, phone, WhatsApp, email and timings for Sundarvana, Ayurveda & Panchakarma Centre.",
   path: "/contact",
 });
 

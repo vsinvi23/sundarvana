@@ -2,15 +2,15 @@ import type { FAQ } from "@/types";
 
 // Contact details below are placeholders. Replace with confirmed clinic details before launch.
 export const clinic = {
-  name: "Sundar Arogyam",
-  fullName: "Sundar Arogyam Clinic",
+  name: "Sundarvana",
+  fullName: "Sundarvana Clinic",
   tagline: "Ayurveda & Panchakarma Centre",
   services: "Ayurveda | Panchakarma | Diet & Lifestyle Care",
   phone: "+91 98765 43210",
   phoneHref: "tel:+919876543210",
   whatsappBase: "https://wa.me/919876543210",
   whatsappHref:
-    "https://wa.me/919876543210?text=Hello%20Sundar%20Arogyam%2C%20I%20would%20like%20to%20book%20a%20consultation.",
+    "https://wa.me/919876543210?text=Hello%20Sundarvana%2C%20I%20would%20like%20to%20book%20a%20consultation.",
   email: "sundarvanaorg@gmail.com",
   siteUrl: process.env.NEXT_PUBLIC_SITE_URL ?? "https://sundarvana.org",
   address: "Address to be confirmed",
@@ -22,7 +22,7 @@ export const clinic = {
   safeCare:
     "Natural therapies and lifestyle measures do not replace necessary medical treatment. Patients should not stop, reduce or substitute prescribed medicines without consulting the clinician responsible for their care. Panchakarma and other procedures are offered only when clinically suitable and within the practitioner's qualifications.",
   intro:
-    "Welcome to Sundar Arogyam, Ayurveda & Panchakarma Centre. We aim to provide individualised Ayurvedic consultation and traditional wellness therapies with a focus on holistic assessment, healthy daily routines and patient education. Our approach is tailored to each person's needs, with attention to safety and coordination with other medical care whenever required.",
+    "Welcome to Sundarvana, Ayurveda & Panchakarma Centre. We aim to provide individualised Ayurvedic consultation and traditional wellness therapies with a focus on holistic assessment, healthy daily routines and patient education. Our approach is tailored to each person's needs, with attention to safety and coordination with other medical care whenever required.",
   stats: [] as { label: string; value: string }[],
 };
 

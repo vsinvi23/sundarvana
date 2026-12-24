@@ -1,6 +1,6 @@
 import type { Condition } from "@/types";
 
-// Source: Sundar Arogyam Website Disease & Treatment Content Directory (sections 1-9).
+// Source: Sundarvana Website Disease & Treatment Content Directory (sections 1-9).
 // Listed concerns are areas where a consultation may help. They are not claims of cure.
 export const conditions: Condition[] = [
   {

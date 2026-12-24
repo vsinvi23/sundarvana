@@ -10,7 +10,7 @@ import { buildMetadata } from "@/lib/utils/seo";
 import Link from "next/link";
 
 export const metadata = buildMetadata({
-  title: "Sundar Arogyam: Ayurveda & Panchakarma Centre",
+  title: "Sundarvana: Ayurveda & Panchakarma Centre",
   description: "Individualised Ayurvedic consultation, Panchakarma and supportive therapies, and diet and lifestyle care for digestion, joints, skin, women's and men's health, fertility support, stress and sleep.",
   path: "/",
 });

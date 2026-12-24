@@ -5,15 +5,15 @@ import { clinic } from "@/lib/data/clinic";
 import { buildMetadata } from "@/lib/utils/seo";
 
 export const metadata = buildMetadata({
-  title: "About Sundar Arogyam",
-  description: "Sundar Arogyam, an Ayurveda & Panchakarma Centre focused on individualised assessment, healthy routines and patient education.",
+  title: "About Sundarvana",
+  description: "Sundarvana, an Ayurveda & Panchakarma Centre focused on individualised assessment, healthy routines and patient education.",
   path: "/about",
 });
 
 export default function AboutPage() {
   return (
     <>
-      <PageHeader crumbs={[{ name: "About", path: "/about" }]} title="About Sundar Arogyam" eyebrow="Ayurveda & Panchakarma Centre" description={clinic.intro} />
+      <PageHeader crumbs={[{ name: "About", path: "/about" }]} title="About Sundarvana" eyebrow="Ayurveda & Panchakarma Centre" description={clinic.intro} />
       <Container className="grid items-center gap-10 py-12 md:grid-cols-2">
         <div className="space-y-4 text-lg text-ink/90">
           <p>{clinic.philosophy}</p>

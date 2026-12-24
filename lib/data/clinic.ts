@@ -12,7 +12,7 @@ export const clinic = {
   whatsappHref:
     "https://wa.me/919876543210?text=Hello%20Sundar%20Arogyam%2C%20I%20would%20like%20to%20book%20a%20consultation.",
   email: "sundarvanaorg@gmail.com",
-  siteUrl: process.env.NEXT_PUBLIC_SITE_URL ?? "https://sundarvan.org",
+  siteUrl: process.env.NEXT_PUBLIC_SITE_URL ?? "https://sundarvana.org",
   address: "Address to be confirmed",
   hours: "Timings to be confirmed",
   disclaimer:

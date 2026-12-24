@@ -20,6 +20,12 @@ export const localBusinessJsonLd = () => ({
   url: clinic.siteUrl,
   telephone: clinic.phone,
   email: clinic.email,
+  address: {
+    "@type": "PostalAddress",
+    addressLocality: clinic.city,
+    addressRegion: clinic.region,
+    addressCountry: clinic.country,
+  },
   medicalSpecialty: "Ayurveda",
   description: "Ayurveda & Panchakarma Centre",
 });

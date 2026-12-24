@@ -52,9 +52,22 @@ export default async function TreatmentPage({ params }: Props) {
               <section aria-labelledby="about" className="space-y-4">
                 <h2 id="about" className="font-serif text-2xl text-primary">About {t.name}</h2>
                 <p className="text-ink/90">{t.details.overview}</p>
+                <p className="text-ink/90"><strong>What the name means:</strong> {t.details.sanskritMeaning}</p>
                 <p className="text-ink/90"><strong>Ayurvedic principle:</strong> {t.details.principle}</p>
+                <p className="text-ink/90"><strong>Kerala practice:</strong> {t.details.keralaPractice}</p>
                 <p className="text-ink/90"><strong>How it is performed:</strong> {t.details.process}</p>
+                <p className="text-ink/90"><strong>Typical course:</strong> {t.details.sessionFormat}</p>
               </section>
+              <div className="grid gap-6 md:grid-cols-2">
+                <section aria-labelledby="suits">
+                  <h2 id="suits" className="font-serif text-xl text-primary">Who it may suit</h2>
+                  <ul className="mt-3 list-disc space-y-2 pl-5 text-ink/90">{t.details.suitableFor.map((b) => <li key={b}>{b}</li>)}</ul>
+                </section>
+                <section aria-labelledby="avoid">
+                  <h2 id="avoid" className="font-serif text-xl text-primary">Who should avoid it</h2>
+                  <ul className="mt-3 list-disc space-y-2 pl-5 text-ink/90">{t.details.avoidIf.map((b) => <li key={b}>{b}</li>)}</ul>
+                </section>
+              </div>
               <section aria-labelledby="benefits">
                 <h2 id="benefits" className="font-serif text-2xl text-primary">Commonly described benefits</h2>
                 <ul className="mt-3 list-disc space-y-2 pl-5 text-ink/90">{t.details.benefits.map((b) => <li key={b}>{b}</li>)}</ul>

@@ -13,7 +13,11 @@ export const clinic = {
     "https://wa.me/919876543210?text=Hello%20Sundarvana%2C%20I%20would%20like%20to%20book%20a%20consultation.",
   email: "sundarvanaorg@gmail.com",
   siteUrl: process.env.NEXT_PUBLIC_SITE_URL ?? "https://sundarvana.org",
-  address: "Address to be confirmed",
+  // City confirmed; street address still to be added.
+  address: "Varanasi, Uttar Pradesh, India (street address to be confirmed)",
+  city: "Varanasi",
+  region: "Uttar Pradesh",
+  country: "IN",
   hours: "Timings to be confirmed",
   disclaimer:
     "Information on this website is for general educational purposes and does not replace an individual consultation, diagnosis or treatment plan. Results vary from person to person. Ayurvedic medicines and procedures may have risks, side effects or interactions and should be used only under qualified professional guidance. Do not stop or change prescribed medicines without speaking to the prescribing clinician. In an emergency, seek immediate medical care.",

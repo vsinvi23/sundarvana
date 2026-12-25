@@ -64,7 +64,8 @@ export function Header() {
         </button>
       </Container>
       {open && (
-        <div id="mobile-drawer" className="fixed inset-x-0 top-20 bottom-0 overflow-y-auto bg-cream p-6 lg:hidden">
+        // Drawer starts below the header (h-32 = 8rem plus the 4px gradient bar) and sits under it.
+        <div id="mobile-drawer" className="fixed inset-x-0 top-[132px] bottom-0 z-30 overflow-y-auto bg-cream p-6 lg:hidden">
           <nav aria-label="Mobile" className="flex flex-col gap-1">
             {[{ href: "/", label: "Home" }, ...nav].map((n) => (
               <Link key={n.href} href={n.href} onClick={() => setOpen(false)} className="rounded-lg px-3 py-3 text-lg font-semibold text-clay hover:bg-primary-50">
